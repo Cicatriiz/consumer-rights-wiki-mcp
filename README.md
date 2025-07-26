@@ -2,6 +2,10 @@
 
 A Model Context Protocol (MCP) server that provides access to the Consumer Rights Wiki, a platform documenting modern consumer exploitation issues.
 
+<a href="https://glama.ai/mcp/servers/@Cicatriiz/consumer-rights-wiki-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@Cicatriiz/consumer-rights-wiki-mcp/badge" alt="Consumer Rights Wiki Server MCP server" />
+</a>
+
 ## Overview
 
 This MCP server enables AI assistants to interact with the Consumer Rights Wiki (https://consumerrights.wiki), which documents various forms of consumer exploitation including:
