@@ -1,5 +1,7 @@
 # Consumer Rights Wiki MCP Server
 
+[![Security Scan](https://img.shields.io/endpoint?url=https://mcpampel.com/badge/cicatriiz/consumer-rights-wiki-mcp.json)](https://mcpampel.com/repo/cicatriiz/consumer-rights-wiki-mcp)
+
 A Model Context Protocol (MCP) server that provides access to the Consumer Rights Wiki, a platform documenting modern consumer exploitation issues.
 
 ## Overview
